@@ -8,5 +8,4 @@ To control it:
 If when trying to execute the python script, the following error appears: <br>
 _[rosrun] Found the following, but they're either not files,<br>
 [rosrun] or not executable:_
-
-Pleas change file's permission, by typing: `chmod +x gripper_action_control.py`
+Please change file's permission, by typing: `chmod +x gripper_action_control.py`
